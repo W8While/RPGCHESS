@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8313bf3d2a754534c838dcb1d2a5f08d, type: 3}
+  m_Name: TypeAdding3
+  m_EditorClassIdentifier: 
+  _name: TypeAdding
+  _sprite: {fileID: 6649805758212676109, guid: 643cf6f41d22ef440ab6ea5758e74325, type: 3}
+  _description: TypeAdding3Description
+  _level: 3
+  _cost: 130
+  _id: 5
+  _fxEffect: {fileID: 0}
+  _audioClip: {fileID: 0}
+  _moveBeforRemoveType: 9
+  _isSpriteVisibleEnemy: 0

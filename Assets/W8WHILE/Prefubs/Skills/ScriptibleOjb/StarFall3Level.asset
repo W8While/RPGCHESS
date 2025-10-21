@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b12dba30cb0448147879b243254e7459, type: 3}
+  m_Name: StarFall3Level
+  m_EditorClassIdentifier: 
+  _name: StarFall
+  _sprite: {fileID: -3771479036638091419, guid: 20600e8a88d8d4c42ab112eae77bbf4d, type: 3}
+  _description: StarFall3Description
+  _level: 3
+  _cost: 180
+  _id: 4
+  _fxEffect: {fileID: 4758748034122070780, guid: 6587f6d68ed976e4a95d987d0a0b2bf4, type: 3}
+  _audioClip: {fileID: 0}
+  _starCount: 6
+  _moveBeforSpawn: 5

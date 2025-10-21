@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f3170d0b5f79d4cbc659c0cd6c1130, type: 3}
+  m_Name: WhiteQuenn
+  m_EditorClassIdentifier: 
+  Sprite: {fileID: 7895035077845509358, guid: ecf7afed22872e947a696cf47086f623, type: 3}
+  PiecesObject: {fileID: 1148302037327941331, guid: 08df16d0d738a3647adabd32509f27e6, type: 3}
+  StartColor: 1
+  StartType: 1
+  StartRewardGold: 110
+  StartCost: 230
+  bombSprite:
+  - {fileID: 6732958855956904148, guid: af2fd0e67c5345f4e8e7a4a444fea291, type: 3}
+  - {fileID: -740299039218437236, guid: b7750bb5e2388aa449aff20688c43a79, type: 3}
+  - {fileID: 4094112544087155908, guid: 0e6453ab79287154caaa23b60e1b0fff, type: 3}
+  - {fileID: 6331667062078657981, guid: ddb7520581d54934c948ca04928ecf2e, type: 3}
+  - {fileID: -6599776578544415039, guid: 79a0dc715fc0bf048824fc15a77c9b6c, type: 3}
+  - {fileID: 6905593206959809021, guid: 191c0894a0b7e9843a32f98fa6886ee0, type: 3}
+  - {fileID: -8105572022457175957, guid: fa78a6e063655ea4fa0b5b6b01cf3daa, type: 3}
+  - {fileID: 6740883696747539795, guid: 28afe497272e341418ff18d42ccd6d2b, type: 3}
+  - {fileID: 2374861702561291507, guid: 300bb4eac0cb713458a78d7f72aa4d14, type: 3}
+  - {fileID: -1844627660715220068, guid: 5a5fa618bbaa2e842b148afaacece742, type: 3}
+  bloodSprites:
+  - {fileID: -855298285791758126, guid: 7d50d6a4b3587844b99819be95341252, type: 3}
+  - {fileID: 6937817954938267909, guid: 60a5b990ef923504a9811cc80be5c766, type: 3}
+  - {fileID: -6470460504253458178, guid: b9e7190c17a565f4986b62dc93de3dbf, type: 3}
+  - {fileID: -4178046375966092550, guid: d0519ba7f311de745bd717a67025919a, type: 3}
+  - {fileID: 4130640169021434097, guid: 0e510311a5a927b4c9d9c1df847d48ad, type: 3}
+  - {fileID: 3465286685962602723, guid: 721a2c7fac1d064458cb524501d291c3, type: 3}
+  - {fileID: 7028616704906629411, guid: 2b87d6cdc6ca5fb4f8b03d8f74d14ae9, type: 3}
+  - {fileID: 8288426215254106694, guid: 4a759a37b63b9584892f0081c7ff3d9b, type: 3}
+  - {fileID: 4113829005332862926, guid: 211c1b6a1be8e4f4192b2adff86374bf, type: 3}
+  TypeAddingType: 0200030504
+  TypeAddingSprites:
+  - {fileID: 1379780806020190625, guid: 5670674dc0b0f8847b21d7afa930ec34, type: 3}
+  - {fileID: -4821530343430527414, guid: d49596711c1aa474e9281bd8dbbdbb95, type: 3}
+  - {fileID: -5711848221618334454, guid: 24932a3e0932f1e4b8c883928d4f4ed9, type: 3}
+  - {fileID: 2533179969505074583, guid: ac44b720316e3e04586efd03576145c2, type: 3}
+  - {fileID: 6402892968040458680, guid: 6dc5f5af20ac9d04d9854d403fb29ab7, type: 3}
+  Description: "\u041A\u041E\u0420\u041E\u041B\u0415\u0412\u0410"
